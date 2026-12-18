@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f1e6;color:#22301f;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,#1d3b22,#3d6b35);color:#fff;padding:28px 0 20px;position:relative}
+header h1{margin:0;font-size:2rem}header p{margin:6px 0 0;opacity:.92;max-width:640px}
+#langBtn{position:absolute;top:24px;right:16px;background:#f2c14e;border:0;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;color:#22301f}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding-top:16px;padding-bottom:4px}
+nav button{border:2px solid #3d6b35;background:#fff;color:#1d3b22;border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:600}
+nav button.on{background:#3d6b35;color:#fff}
+main{padding-top:14px;padding-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #ddd6bf;border-radius:14px;padding:16px;box-shadow:0 1px 3px rgba(34,48,31,.08)}
+.card h3{margin:0 0 8px;font-size:1.02rem}.src{font-size:.8rem;color:#6b7256;margin-top:10px}
+.tag{display:inline-block;background:#e8efdc;color:#1d3b22;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700;margin-bottom:8px}
+input,select,textarea{width:100%;padding:10px;border:1.5px solid #b9c2a4;border-radius:10px;margin:4px 0 12px;font:inherit;background:#fff}
+label{font-weight:600;font-size:.92rem}
+.btn{background:#3d6b35;color:#fff;border:0;border-radius:10px;padding:10px 20px;font-weight:700;cursor:pointer;margin-right:8px}
+.btn.alt{background:#f2c14e;color:#22301f}.btn.danger{background:#b3382e}
+.err{color:#b3382e;font-weight:600}.ok{color:#2e6b30;font-weight:600}.empty{color:#6b7256;padding:24px;text-align:center}
+.big{font-size:1.6rem;font-weight:800;color:#1d3b22}
+.quizopt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #b9c2a4;border-radius:10px;padding:10px 14px;margin:6px 0;cursor:pointer;font:inherit}
+.quizopt.sel{border-color:#3d6b35;background:#e8efdc;font-weight:700}
+footer{color:#6b7256;font-size:.85rem;padding-bottom:28px}
+@media(max-width:480px){header h1{font-size:1.5rem}#langBtn{top:18px}}
